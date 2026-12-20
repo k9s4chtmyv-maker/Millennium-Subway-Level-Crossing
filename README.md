@@ -2,7 +2,7 @@
 
 A mod for Cities: Skylines II that lets metro tracks cross roads at ground level.
 
-![A bus waiting at a metro level crossing](images/crossing-in-use.png)
+![A bus waiting at a metro level crossing](crossing-in-use.png)
 
 In the base game, a metro track drawn across a road turns into a small bridge. With this mod it becomes a level crossing, like the ones train tracks have.
 
@@ -14,7 +14,7 @@ In the base game, a metro track drawn across a road turns into a small bridge. W
 - The third rail stops on both sides of the road.
 - Tunnels and viaducts still pass under and over roads.
 
-![Crossings on different road types, next to a train track](images/overview.jpg)
+![Crossings on different road types, next to a train track](overview.jpg)
 
 ## Install
 
