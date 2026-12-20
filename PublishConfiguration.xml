@@ -1,37 +1,50 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Used only when uploading to Paradox Mods. ModId is filled in after the first upload. -->
 <Publish>
-  <ModId Value="" />
-  <DisplayName Value="Millenniums Metro Level Crossings" />
-  <ShortDescription Value="Lets metro tracks cross roads at ground level, with working barriers, lights and concrete panels." />
-  <LongDescription>
-Draw a metro track across a road in the base game and you get a little bridge. With this mod you get a proper level crossing instead.
+	<!--Filled in after the first upload-->
+	<ModId Value="173139" />
+	<DisplayName Value="Millennium Subway Level Crossings" />
+	<ShortDescription Value="Lets subway tracks cross roads at ground level, with working barriers, lights and concrete panels." />
+	<LongDescription>
+Draw a subway track across a road in the base game and you get a little bridge. With this mod you get a proper level crossing instead.
 
-WHAT IT DOES
-- Metro tracks and roads cross at ground level, with barriers, lights and stop lines
-- Vehicles and pedestrians wait for the metro
+## What it does
+- Subway tracks and roads cross at ground level, with barriers, lights and stop lines
+- Vehicles and pedestrians wait for the subway
 - Concrete panels, like the ones on train crossings
 - The third rail stops on both sides of the road
 - Tunnels and viaducts still pass under and over roads
 
-HOW TO USE IT
-Draw a metro track across a road with the elevation set to 0.
+## How to use it
+Draw a subway track across a road with the elevation set to 0.
 
-BETA
+## Beta
 This is an early version. Please back up your saves before using it.
 
-KNOWN ISSUES
+## Known issues
 - Panels can stop short where a road bends. Train crossings in the base game do the same.
-- Footpaths and bike paths can't cross metro tracks.
-- Bulldoze your metro crossings before removing the mod, or they may look broken.
-- Not tested with other mods yet.
+- Footpaths and bike paths can't cross subway tracks.
+- Bulldoze your subway crossings before removing the mod, or they may look broken.
 
-ABOUT
-Created and tested in-game by Millennium. The code was written with AI (Claude by Anthropic). It is open source under the MIT licence: [GitHub link]
-  </LongDescription>
-  <Thumbnail Value="Properties/Thumbnail.png" />
-  <Tag Value="Code Mod" />
-  <ModVersion Value="0.2.2" />
-  <GameVersion Value="1.*" />
-  <ChangeLog>First public beta.</ChangeLog>
+## Please note
+The subway train in the picture with the blue bus is from the Generic S-Bahn Pack by UnMaestro. It is not included in this mod.
+
+## Bug reports and requests
+Please open an issue on GitHub or message me on Discord: **Millennium1001**
+
+## About
+Created and tested in-game by Millennium. The code was written with AI (Claude by Anthropic). It is open source under the MIT licence, see the GitHub link.
+	</LongDescription>
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<Screenshot Value="Properties/Screenshots/city.jpg" />
+	<Screenshot Value="Properties/Screenshots/crossing-in-use.png" />
+	<Screenshot Value="Properties/Screenshots/overview.jpg" />
+	<Tag Value="Code Mod" />
+	<ForumLink Value="" />
+	<ModVersion Value="0.2.3" />
+	<GameVersion Value="1.7.*" />
+	<Dependency Id="" />
+	<RequiredDLC Value="" />
+	<ChangeLog>
+Fixed: the mod did nothing until a restart if it was added while the game was running.
+	</ChangeLog>
+	<ExternalLink Type="github" Url="https://github.com/k9s4chtmyv-maker/Millennium-Subway-Level-Crossing" />
 </Publish>

@@ -11,7 +11,7 @@ using Unity.Entities;
 using Unity.Mathematics;
 
 [assembly: AssemblyTitle("MetroCrossings")]
-[assembly: AssemblyVersion("0.2.2.0")]
+[assembly: AssemblyVersion("0.2.3.0")]
 
 namespace MetroCrossings
 {
@@ -22,7 +22,7 @@ namespace MetroCrossings
 
         public void OnLoad(UpdateSystem updateSystem)
         {
-            Log.Info("Metro Crossings 0.2.2 loading");
+            Log.Info("Metro Crossings 0.2.3 loading");
             // Right after the game has worked out which networks each road may cross.
             updateSystem.UpdateAfter<RoadLayerSystem, NetInitializeSystem>(SystemUpdatePhase.PrefabUpdate);
             updateSystem.UpdateAfter<CrossingPanelSystem, NetInitializeSystem>(SystemUpdatePhase.PrefabUpdate);
@@ -46,6 +46,7 @@ namespace MetroCrossings
     {
         private EntityQuery m_Roads;
         private EntityQuery m_NewRoads;
+        private bool m_Applied;
 
         public bool ConnectEnabled { get; private set; } = true;
 
@@ -62,11 +63,15 @@ namespace MetroCrossings
                 ComponentType.ReadOnly<RoadData>(),
                 ComponentType.ReadOnly<NetData>(),
                 ComponentType.Exclude<Deleted>());
-            RequireForUpdate(m_NewRoads);
         }
 
         protected override void OnUpdate()
         {
+            // The first run takes every road. If the mod is added while the game is running,
+            // the roads are already there and none of them counts as new.
+            if (m_Applied ? m_NewRoads.IsEmptyIgnoreFilter : m_Roads.IsEmptyIgnoreFilter)
+                return;
+            m_Applied = true;
             Apply();
         }
 

@@ -21,6 +21,7 @@ namespace MetroCrossings
     {
         private EntityQuery m_Lanes;
         private EntityQuery m_NewLanes;
+        private bool m_Applied;
 
         protected override void OnCreate()
         {
@@ -35,11 +36,15 @@ namespace MetroCrossings
                 ComponentType.ReadOnly<TrackLaneData>(),
                 ComponentType.ReadOnly<SubMesh>(),
                 ComponentType.Exclude<Deleted>());
-            RequireForUpdate(m_NewLanes);
         }
 
         protected override void OnUpdate()
         {
+            // As with the roads, the first run takes every lane.
+            if (m_Applied ? m_NewLanes.IsEmptyIgnoreFilter : m_Lanes.IsEmptyIgnoreFilter)
+                return;
+            m_Applied = true;
+
             using (NativeArray<Entity> lanes = m_Lanes.ToEntityArray(Allocator.Temp))
             {
                 if (!FindTrainPanel(lanes, out SubMesh panel, out NetLaneGeometryData trainGeometry))
