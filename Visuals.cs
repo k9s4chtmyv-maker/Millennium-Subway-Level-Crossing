@@ -79,7 +79,8 @@ namespace MetroCrossings
         {
             for (int i = 0; i < lanes.Length; i++)
             {
-                if (EntityManager.GetComponentData<TrackLaneData>(lanes[i]).m_TrackTypes != TrackTypes.Train)
+                // Other mods may let more vehicles use train track, so only ask for trains.
+                if ((EntityManager.GetComponentData<TrackLaneData>(lanes[i]).m_TrackTypes & TrackTypes.Train) == 0)
                     continue;
                 DynamicBuffer<SubMesh> meshes = EntityManager.GetBuffer<SubMesh>(lanes[i], true);
                 for (int j = 0; j < meshes.Length; j++)

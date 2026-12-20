@@ -11,7 +11,7 @@ using Unity.Entities;
 using Unity.Mathematics;
 
 [assembly: AssemblyTitle("MetroCrossings")]
-[assembly: AssemblyVersion("0.2.3.0")]
+[assembly: AssemblyVersion("0.2.4.0")]
 
 namespace MetroCrossings
 {
@@ -22,7 +22,7 @@ namespace MetroCrossings
 
         public void OnLoad(UpdateSystem updateSystem)
         {
-            Log.Info("Metro Crossings 0.2.3 loading");
+            Log.Info("Metro Crossings 0.2.4 loading");
             // Right after the game has worked out which networks each road may cross.
             updateSystem.UpdateAfter<RoadLayerSystem, NetInitializeSystem>(SystemUpdatePhase.PrefabUpdate);
             updateSystem.UpdateAfter<CrossingPanelSystem, NetInitializeSystem>(SystemUpdatePhase.PrefabUpdate);

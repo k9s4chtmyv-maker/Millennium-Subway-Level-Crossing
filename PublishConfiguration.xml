@@ -24,6 +24,13 @@ This is an early version. Please back up your saves before using it.
 - Footpaths and bike paths can't cross subway tracks.
 - Bulldoze your subway crossings before removing the mod, or they may look broken.
 
+## Patches
+**Version 0.2.4**
+- Concrete panels are back when this mod is used together with mods that change train tracks.
+
+**Version 0.2.3**
+- Before, you had to restart the game after adding this mod to your playset. Now it becomes active right after you add it.
+
 ## Please note
 The subway train in the picture with the blue bus is from the Generic S-Bahn Pack by UnMaestro. It is not included in this mod.
 
@@ -39,12 +46,12 @@ Created and tested in-game by Millennium. The code was written with AI (Claude b
 	<Screenshot Value="Properties/Screenshots/overview.jpg" />
 	<Tag Value="Code Mod" />
 	<ForumLink Value="" />
-	<ModVersion Value="0.2.3" />
+	<ModVersion Value="0.2.4" />
 	<GameVersion Value="1.7.*" />
 	<Dependency Id="" />
 	<RequiredDLC Value="" />
 	<ChangeLog>
-Fixed: the mod did nothing until a restart if it was added while the game was running.
+Fixed: no concrete panels at crossings when used together with mods that change train tracks.
 	</ChangeLog>
 	<ExternalLink Type="github" Url="https://github.com/k9s4chtmyv-maker/Millennium-Subway-Level-Crossing" />
 </Publish>
